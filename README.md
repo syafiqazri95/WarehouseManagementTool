@@ -11,12 +11,12 @@ Industry	Use Case
 🚗 Automotive	Parts inventory, service tools
 🏗️ Construction	Materials, safety equipment, tools
 Core Strengths
-✅ Zero Database Dependency — Pure CSV storage, editable in Excel/Google Sheets
-✅ Portable & Lightweight — No server, no installation, runs on any Windows machine with Python
-✅ Audit Trail Built-in — Every change logged with timestamp, user, and before/after values
-✅ Import/Export Ready — Seamless integration with barcode/QR scanners via CSV
-✅ Configurable File Paths — Centralize data on network drives or local folders
-✅ Visual Stock Alerts — Color-coded dashboard for LOW/NO STOCK warnings
+✅ Zero Database Dependency - Pure CSV storage, editable in Excel/Google Sheets
+✅ Portable & Lightweight - No server, no installation, runs on any Windows machine with Python
+✅ Audit Trail Built-in - Every change logged with timestamp, user, and before/after values
+✅ Import/Export Ready - Seamless integration with barcode/QR scanners via CSV
+✅ Configurable File Paths - Centralize data on network drives or local folders
+✅ Visual Stock Alerts - Color-coded dashboard for LOW/NO STOCK warnings
 
 Key Features
 Dashboard: Real-time stock status monitoring with color-coded alerts
@@ -75,22 +75,6 @@ Persistence: Saved to config.json (survives program restarts)
 
 System Requirements
 Operating System: Windows 7/10/11 or Linux/MacOS (with tkinter support)
-Python: Version 3.7 or higher
-Dependencies:
-bash
-pip install tkcalendar
-(All other libraries are Python built-ins)
-Installation & First Run
-Step 1: Download the Program
-Save the Python script as SparePartManagement.py
-
-Step 2: Run the Program
-cmd
-python SparePartManagement.py
-Or double-click the .py file if Python is associated.
-
-Step 3: Automatic File Creation
-On first launch, the program automatically creates these files in the same folder:
 
 File	Purpose	Auto-Created
 Part_Master.csv	Master inventory database	✅
