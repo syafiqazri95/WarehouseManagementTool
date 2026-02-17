@@ -26,25 +26,6 @@ Advanced Search: Multi-field AND filtering with live grid editing
 Audit Logging: Per-cell change tracking with original/modified values
 Settings Panel: Admin-controlled file path management with login protection
 
-Architecture & Data Flow
-sql
-┌─────────────────────────────────────────────────────────────┐
-│                     USER INTERFACE (Tkinter)                │
-├─────────────────────────────────────────────────────────────┤
-│  Dashboard  │  Register  │  Issue Out  │  Replenish  │  Search
-└──────┬──────┴────────┬───┴──────┬──────┴──────┬──────┴──────┘
-       │               │          │             │
-       ▼               ▼          ▼             ▼
-┌─────────────────────────────────────────────────────────────┐
-│                  BUSINESS LOGIC LAYER                       │
-│  - Validation Rules  - Stock Calculations  - Audit Diffing  │
-└──────────────────────┬──────────────────────────────────────┘
-                       ▼
-┌─────────────────────────────────────────────────────────────┐
-│                   DATA PERSISTENCE LAYER                    │
-│  Part_Master.csv  │  Issue_Log.csv  │  Audit_Log.csv        │
-│  config.json      │  debug_runtime.log.txt                  │
-└─────────────────────────────────────────────────────────────┘
 Module Breakdown
 A. Dashboard Module
 Purpose: Centralized stock monitoring
